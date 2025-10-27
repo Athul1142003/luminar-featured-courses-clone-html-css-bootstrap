@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.section-1{
+    margin-top: 100px;
+}
+.online-course p{
+    color: #9116a1;
+    background-color: #E7EffC;
+    width: fit-content;
+    padding: 7px 15px;
+    border-radius: 4px;
+    border: none;
+
+}
+.navbar-nav {
+    height: 20px;
+}
+.navbar-nav a{
+    font-size: 18px;
+    color: #39557E;
+    font-weight: 550;
+}
+.section1-cards .card{
+    height: 480px;
+    width: 510px;
+
+}
+body {
+  background-color: #f4f7fb !important;
+}
+.container {
+  background: transparent !important;
+}
+.section1-cards{
+    row-gap: 25px;
+}
+.courses_rating i{
+    color: gold;
+}
+.see-more a{
+    text-decoration: none;
+    font-weight: 500;
+    
+}
+.see-more{
+    padding-bottom: 50px;
+}
+.item-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-img::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: left 0.7s ease;
+}
+
+.shine-img:hover::after {
+  left: 125%;
+}
+
+.shine-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  transition: all 0.4s ease-in-out;
+}
+
+.shine-img:hover img {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(145, 22, 161, 0.6);
+  cursor: pointer;
+}
+/* ✨ Common Shine Effect — reusable for both image and label */
+@keyframes shine-move {
+  0% {
+    left: -75%;
+  }
+  100% {
+    left: 125%;
+  }
+}
+
+.has-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.has-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: left 0.7s ease;
+}
+
+/* Hover-triggered shine (same for both img and label) */
+.has-shine:hover::after {
+  left: 125%;
+}
+
+/* Apply on the image wrapper */
+.shine-img {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Apply same shine effect to label-container */
+.label-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* When parent (item-shine) is hovered, both shine */
+.item-shine:hover .shine-img::after,
+.item-shine:hover .label-container::after {
+  left: 125%;
+}
+
+/* Optional — auto-loop continuous shine for label only */
+.label-container.auto-shine::after {
+  animation: shine-move 1s linear infinite;
+}
+.container-fluid h2{
+  color: #082a5e;
+}
